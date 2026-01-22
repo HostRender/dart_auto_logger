@@ -1,0 +1,18 @@
+name: dart_auto_logger
+description: Automatic debug logging for Dart (Appwrite functions). Pure Dart with no Flutter dependencies.
+version: 1.0.0
+repository: https://github.com/HostRender/dart_auto_logger
+issue_tracker: https://github.com/HostRender/dart_auto_logger/issues
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  talker: ^4.0.0
+  uuid: ^4.0.0
+  meta: ^1.9.0
+  web_socket_channel: ^3.0.0
+  drift: ^2.14.0
+
+dev_dependencies:
+  lints: ^4.0.0
